@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="screen-orientation" content="portrait" />
+
+    <!-- App name and description -->
+    <title>Haifa Cafe</title>
+    <meta name="application-name" content="Haifa Cafe" />
+    <meta name="description" content="Haifa Cafe loyalty rewards" />
+
+    <!-- iOS "Add to Home Screen" settings -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Haifa Cafe" />
+
+    <!-- Android / Chrome "Add to Home Screen" -->
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- Theme color (matches Haifa dark green) -->
+    <meta name="theme-color" content="#1a2e1a" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- PWA manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <style>
+      @media screen and (orientation: landscape) {
+        html { transform: rotate(-90deg); transform-origin: left top; width: 100vh; height: 100vw; overflow-x: hidden; position: absolute; top: 100%; left: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
